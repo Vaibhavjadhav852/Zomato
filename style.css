@@ -1,0 +1,219 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Helvetica;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+
+
+.main{
+    /* height: 100%; */
+    width: 100%;
+    background-color: #F8F8F8;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+    /* perspective: 1000px; */
+    
+}
+.card{
+    height: 350px;
+    width: 22%;
+    background-color: blanchedalmond;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    transform: rotatex(5deg);
+      transition: transform 0.6s ease;
+
+    /* transform: rotatey(5deg); */
+}
+
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: all ease .9s;
+    transform: translateX(40deg);
+    
+}
+
+.top{
+    height: 20%;
+    width: 100%;
+    background-color: transparent;
+    position: absolute;
+    transition: all ease .9s;
+    transform: translateY(-100%);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 20px;
+}
+
+button{
+    border: none;
+    padding: 10px 10px;
+    border-radius: 10px;
+    color: #E60023;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.card:hover .top{
+    transform: translateY(1%);
+}
+
+.bottom{
+    height: 40%;
+    width: 100%;
+    background: linear-gradient(transparent,black);
+    position: absolute;
+    transition: all ease .9s;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.bottom h2{
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: white;
+    background-color: #E60023;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.ri-arrow-right-up-long-fill{
+    color: white;
+    font-size: 18px;
+    background-color: white;
+}
+.icon{
+    display: flex;
+    align-items: flex-start;
+    justify-content: end;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    cursor: pointer;    
+    /* background-color: #fff; */
+}
+
+
+.icon i{
+    background: white;
+    padding: 9px 10px;
+    font-size: 18px;
+    color: #E60023;
+    border-radius: 50%;
+    margin-left: 5px;
+    margin-top: -810px;
+    transition: all ease .6s;
+}
+
+i:hover{
+    background-color: #E60023;
+    color: white;
+}
+
+
+.card:hover .bottom{
+    transform: translateY(-100%);
+}
+
+.card:hover img{
+    transform: scale(1.1);
+}
+.card:hover {
+  transform: rotateY(0deg) scale(1.05); /* makes it face forward smoothly */
+}
+
+
+@media (max-width:768px) {
+    .card{
+    height: 350px;
+    width: 100%;
+    background-color: blanchedalmond;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    transform: rotatex(5deg);
+      transition: transform 0.6s ease;
+
+    /* transform: rotatey(5deg); */
+}
+
+.main{
+    /* height: 100%; */
+    width: 100%;
+    background-color: #F8F8F8;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+    flex-wrap: wrap;
+    padding-bottom: 70px;
+    /* perspective: 1000px; */
+    
+}
+}
+
+#h1{
+    height: 20%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F8F8F8;
+    font-style: italic;
+    /* padding: 30px; */
+    
+}
+
+#h1 h1{
+    background-color: #E60023;
+    padding: 20px 30px;
+    border-radius: 50px;
+    color: white;
+    font-size: 35px;
+}
+
+@media (max-width:768px) {
+   #h1{
+    height: 15%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F8F8F8;
+    font-size: 25px;
+    font-style: italic;
+    padding: 30px;
+    padding-bottom: 40px;
+    
+} 
+#h1 h1{
+    background-color: #E60023;
+    padding: 10px 20px;
+    border-radius: 50px;
+    color: white;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 20px;
+}
+}
